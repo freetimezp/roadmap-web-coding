@@ -492,6 +492,44 @@ export const roadmapData = [
             enabled: true,
         },
     },
+
+    {
+        id: 17,
+        number: "017",
+        title: "CSS Background gradient",
+        description:
+            "Learn how to create beautiful backgrounds using CSS gradients. From simple color transitions to complex radial compositions.",
+        category: "CSS",
+
+        topic: "Fundamentals",
+        difficulty: "Beginner",
+        status: "published",
+
+        learningUrl:
+            "https://github.com/freetimezp/school-017-background-gradient",
+        learningDemo:
+            "https://freetimezp.github.io/school-017-background-gradient/",
+        testUrl:
+            "https://github.com/freetimezp/skillscheck-017-background-gradient/",
+        testDemo:
+            "https://freetimezp.github.io/skillscheck-017-background-gradient/",
+
+        preview: "./assets/images/100/017-background-gradient.jpg",
+        tags: [
+            "HTML",
+            "CSS",
+            "Background gradient",
+            "Semantic HTML",
+            "Fundamentals",
+        ],
+
+        // skill test data
+        skillCheck: {
+            id: "017",
+            title: "CSS Background gradient",
+            enabled: true,
+        },
+    },
 ];
 
 // Future entries can use status: "planned" or "in-progress".
