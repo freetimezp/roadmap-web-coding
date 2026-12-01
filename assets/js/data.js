@@ -530,6 +530,34 @@ export const roadmapData = [
             enabled: true,
         },
     },
+
+    {
+        id: 18,
+        number: "018",
+        title: "CSS Text gradient",
+        description:
+            "Ordinary text doesn't have to look ordinary. Learn how to use CSS gradients, background clipping and transparent text fill to create colorful typography.",
+        category: "CSS",
+
+        topic: "Fundamentals",
+        difficulty: "Beginner",
+        status: "published",
+
+        learningUrl: "https://github.com/freetimezp/school-018-text-gradient",
+        learningDemo: "https://freetimezp.github.io/school-018-text-gradient/",
+        testUrl: "https://github.com/freetimezp/skillscheck-018-text-gradient/",
+        testDemo: "https://freetimezp.github.io/skillscheck-018-text-gradient/",
+
+        preview: "./assets/images/100/018-text-gradient.jpg",
+        tags: ["HTML", "CSS", "Text gradient", "Semantic HTML", "Fundamentals"],
+
+        // skill test data
+        skillCheck: {
+            id: "018",
+            title: "CSS Text gradient",
+            enabled: true,
+        },
+    },
 ];
 
 // Future entries can use status: "planned" or "in-progress".
