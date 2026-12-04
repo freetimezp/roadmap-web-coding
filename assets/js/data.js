@@ -558,6 +558,34 @@ export const roadmapData = [
             enabled: true,
         },
     },
+
+    {
+        id: 19,
+        number: "019",
+        title: "CSS Opacity",
+        description:
+            "Explore CSS opacity, transparency and alpha colors. Understand how colors interact with backgrounds and how to control visual depth in modern interfaces.",
+        category: "CSS",
+
+        topic: "Fundamentals",
+        difficulty: "Beginner",
+        status: "published",
+
+        learningUrl: "https://github.com/freetimezp/school-019-opacity",
+        learningDemo: "https://freetimezp.github.io/school-019-opacity/",
+        testUrl: "https://github.com/freetimezp/skillscheck-019-opacity/",
+        testDemo: "https://freetimezp.github.io/skillscheck-019-opacity/",
+
+        preview: "./assets/images/100/019-opacity.jpg",
+        tags: ["HTML", "CSS", "Opacity", "Semantic HTML", "Fundamentals"],
+
+        // skill test data
+        skillCheck: {
+            id: "019",
+            title: "CSS Opacity",
+            enabled: true,
+        },
+    },
 ];
 
 // Future entries can use status: "planned" or "in-progress".
