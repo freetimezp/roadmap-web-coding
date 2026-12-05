@@ -586,6 +586,41 @@ export const roadmapData = [
             enabled: true,
         },
     },
+
+    {
+        id: 20,
+        number: "020",
+        title: "CSS Outline",
+        description:
+            "Explore outlines, spacing, and keyboard focus. Learn how to create clear visual boundaries without changing an element's layout.",
+        category: "CSS",
+
+        topic: "Fundamentals",
+        difficulty: "Beginner",
+        status: "published",
+
+        learningUrl: "https://github.com/freetimezp/school-020-outline",
+        learningDemo: "https://freetimezp.github.io/school-020-outline/",
+        testUrl: "https://github.com/freetimezp/skillscheck-020-outline/",
+        testDemo: "https://freetimezp.github.io/skillscheck-020-outline/",
+
+        preview: "./assets/images/100/020-outline.jpg",
+        tags: [
+            "HTML",
+            "CSS",
+            "Outline",
+            "Border",
+            "Semantic HTML",
+            "Fundamentals",
+        ],
+
+        // skill test data
+        skillCheck: {
+            id: "020",
+            title: "CSS Outline",
+            enabled: true,
+        },
+    },
 ];
 
 // Future entries can use status: "planned" or "in-progress".
