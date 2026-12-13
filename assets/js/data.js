@@ -621,6 +621,41 @@ export const roadmapData = [
             enabled: true,
         },
     },
+
+    {
+        id: 21,
+        number: "021",
+        title: "HTML Badge",
+        description:
+            "Learn how to create badges, inline labels, and pill-shaped elements using simple CSS. Give information a visual identity without overwhelming your interface.",
+        category: "HTML",
+
+        topic: "Fundamentals",
+        difficulty: "Beginner",
+        status: "published",
+
+        learningUrl: "https://github.com/freetimezp/school-021-badge",
+        learningDemo: "https://freetimezp.github.io/school-021-badge/",
+        testUrl: "https://github.com/freetimezp/skillscheck-021-badge/",
+        testDemo: "https://freetimezp.github.io/skillscheck-021-badge/",
+
+        preview: "./assets/images/100/021-badge.jpg",
+        tags: [
+            "HTML",
+            "CSS",
+            "Badge",
+            "Label",
+            "Semantic HTML",
+            "Fundamentals",
+        ],
+
+        // skill test data
+        skillCheck: {
+            id: "021",
+            title: "HTML Badge",
+            enabled: true,
+        },
+    },
 ];
 
 // Future entries can use status: "planned" or "in-progress".
