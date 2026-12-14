@@ -656,6 +656,41 @@ export const roadmapData = [
             enabled: true,
         },
     },
+
+    {
+        id: 22,
+        number: "022",
+        title: "HTML Indicator dot",
+        description:
+            "A tiny visual element that communicates a lot. Learn how to build status indicators, control their appearance, and position them precisely with CSS.",
+        category: "HTML",
+
+        topic: "Fundamentals",
+        difficulty: "Beginner",
+        status: "published",
+
+        learningUrl: "https://github.com/freetimezp/school-022-indicator-dot",
+        learningDemo: "https://freetimezp.github.io/school-022-indicator-dot/",
+        testUrl: "https://github.com/freetimezp/skillscheck-022-indicator-dot/",
+        testDemo: "https://freetimezp.github.io/skillscheck-022-indicator-dot/",
+
+        preview: "./assets/images/100/022-indicator-dot.jpg",
+        tags: [
+            "HTML",
+            "CSS",
+            "Indicator",
+            "Dot",
+            "Semantic HTML",
+            "Fundamentals",
+        ],
+
+        // skill test data
+        skillCheck: {
+            id: "022",
+            title: "HTML Indicator dot",
+            enabled: true,
+        },
+    },
 ];
 
 // Future entries can use status: "planned" or "in-progress".
