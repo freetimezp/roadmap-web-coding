@@ -691,6 +691,34 @@ export const roadmapData = [
             enabled: true,
         },
     },
+
+    {
+        id: 23,
+        number: "023",
+        title: "HTML Counter",
+        description:
+            "Learn to build circular number counters, align content with precision, and create typography that communicates clearly.",
+        category: "HTML",
+
+        topic: "Fundamentals",
+        difficulty: "Beginner",
+        status: "published",
+
+        learningUrl: "https://github.com/freetimezp/school-023-counter",
+        learningDemo: "https://freetimezp.github.io/school-023-counter/",
+        testUrl: "https://github.com/freetimezp/skillscheck-023-counter/",
+        testDemo: "https://freetimezp.github.io/skillscheck-023-counter/",
+
+        preview: "./assets/images/100/023-counter.jpg",
+        tags: ["HTML", "CSS", "Counter", "Semantic HTML", "Fundamentals"],
+
+        // skill test data
+        skillCheck: {
+            id: "023",
+            title: "HTML Counter",
+            enabled: true,
+        },
+    },
 ];
 
 // Future entries can use status: "planned" or "in-progress".
