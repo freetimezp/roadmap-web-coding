@@ -719,6 +719,34 @@ export const roadmapData = [
             enabled: true,
         },
     },
+
+    {
+        id: 24,
+        number: "024",
+        title: "HTML Qoute",
+        description:
+            "Give meaningful words a place to stand. Explore semantic blockquotes, expressive typography and decorative details that transform simple text into a thoughtful design element.",
+        category: "HTML",
+
+        topic: "Fundamentals",
+        difficulty: "Beginner",
+        status: "published",
+
+        learningUrl: "https://github.com/freetimezp/school-024-qoute",
+        learningDemo: "https://freetimezp.github.io/school-024-qoute/",
+        testUrl: "https://github.com/freetimezp/skillscheck-024-qoute/",
+        testDemo: "https://freetimezp.github.io/skillscheck-024-qoute/",
+
+        preview: "./assets/images/100/024-qoute.jpg",
+        tags: ["HTML", "CSS", "Qoute", "Semantic HTML", "Fundamentals"],
+
+        // skill test data
+        skillCheck: {
+            id: "024",
+            title: "HTML Qoute",
+            enabled: true,
+        },
+    },
 ];
 
 // Future entries can use status: "planned" or "in-progress".
