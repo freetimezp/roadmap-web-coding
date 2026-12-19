@@ -747,6 +747,41 @@ export const roadmapData = [
             enabled: true,
         },
     },
+
+    {
+        id: 25,
+        number: "025",
+        title: "HTML Code Snippet",
+        description:
+            "Learn how to display code beautifully. Explore semantic preformatted text, code elements, whitespace preservation, and responsive overflow.",
+        category: "HTML",
+
+        topic: "Fundamentals",
+        difficulty: "Beginner",
+        status: "published",
+
+        learningUrl: "https://github.com/freetimezp/school-025-snippet",
+        learningDemo: "https://freetimezp.github.io/school-025-snippet/",
+        testUrl: "https://github.com/freetimezp/skillscheck-025-snippet/",
+        testDemo: "https://freetimezp.github.io/skillscheck-025-snippet/",
+
+        preview: "./assets/images/100/025-snippet.jpg",
+        tags: [
+            "HTML",
+            "CSS",
+            "Snippet",
+            "Code",
+            "Semantic HTML",
+            "Fundamentals",
+        ],
+
+        // skill test data
+        skillCheck: {
+            id: "025",
+            title: "HTML Code Snippet",
+            enabled: true,
+        },
+    },
 ];
 
 // Future entries can use status: "planned" or "in-progress".
