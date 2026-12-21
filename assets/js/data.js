@@ -782,6 +782,42 @@ export const roadmapData = [
             enabled: true,
         },
     },
+
+    {
+        id: 26,
+        number: "026",
+        title: "HTML Container",
+        description:
+            "Every element has a place. Every layout has a boundary. Learn how to control the chaos with centered containers, maximum widths and automatic margins.",
+        category: "HTML",
+
+        topic: "Fundamentals",
+        difficulty: "Beginner",
+        status: "published",
+
+        learningUrl: "https://github.com/freetimezp/school-026-container",
+        learningDemo: "https://freetimezp.github.io/school-026-container/",
+        testUrl: "https://github.com/freetimezp/skillscheck-026-container/",
+        testDemo: "https://freetimezp.github.io/skillscheck-026-container/",
+
+        preview: "./assets/images/100/026-container.jpg",
+        tags: [
+            "HTML",
+            "CSS",
+            "Container",
+            "Width",
+            "Margin",
+            "Semantic HTML",
+            "Fundamentals",
+        ],
+
+        // skill test data
+        skillCheck: {
+            id: "026",
+            title: "HTML Container",
+            enabled: true,
+        },
+    },
 ];
 
 // Future entries can use status: "planned" or "in-progress".
