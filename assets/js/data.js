@@ -818,6 +818,42 @@ export const roadmapData = [
             enabled: true,
         },
     },
+
+    {
+        id: 27,
+        number: "027",
+        title: "CSS Flexbox",
+        description:
+            "Discover the magic of CSS Flexbox alignment. Move elements, control spacing and build perfectly organized layouts.",
+        category: "CSS",
+
+        topic: "Fundamentals",
+        difficulty: "Beginner",
+        status: "published",
+
+        learningUrl: "https://github.com/freetimezp/school-027-flexbox",
+        learningDemo: "https://freetimezp.github.io/school-027-flexbox/",
+        testUrl: "https://github.com/freetimezp/skillscheck-027-flexbox/",
+        testDemo: "https://freetimezp.github.io/skillscheck-027-flexbox/",
+
+        preview: "./assets/images/100/027-flexbox.jpg",
+        tags: [
+            "HTML",
+            "CSS",
+            "Flex",
+            "Align",
+            "Justify",
+            "Semantic HTML",
+            "Fundamentals",
+        ],
+
+        // skill test data
+        skillCheck: {
+            id: "027",
+            title: "CSS Flexbox",
+            enabled: true,
+        },
+    },
 ];
 
 // Future entries can use status: "planned" or "in-progress".
