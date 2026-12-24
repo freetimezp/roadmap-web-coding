@@ -854,6 +854,42 @@ export const roadmapData = [
             enabled: true,
         },
     },
+
+    {
+        id: 28,
+        number: "028",
+        title: "CSS Grid",
+        description:
+            "Build powerful layouts with CSS Grid. Control columns, manage spacing and create responsive card systems like a pro.",
+        category: "CSS",
+
+        topic: "Fundamentals",
+        difficulty: "Beginner",
+        status: "published",
+
+        learningUrl: "https://github.com/freetimezp/school-028-grid",
+        learningDemo: "https://freetimezp.github.io/school-028-grid/",
+        testUrl: "https://github.com/freetimezp/skillscheck-028-grid/",
+        testDemo: "https://freetimezp.github.io/skillscheck-028-grid/",
+
+        preview: "./assets/images/100/028-grid.jpg",
+        tags: [
+            "HTML",
+            "CSS",
+            "Grid",
+            "Align",
+            "Justify",
+            "Semantic HTML",
+            "Fundamentals",
+        ],
+
+        // skill test data
+        skillCheck: {
+            id: "028",
+            title: "CSS Grid",
+            enabled: true,
+        },
+    },
 ];
 
 // Future entries can use status: "planned" or "in-progress".
