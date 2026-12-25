@@ -890,6 +890,42 @@ export const roadmapData = [
             enabled: true,
         },
     },
+
+    {
+        id: 29,
+        number: "029",
+        title: "CSS Two column layout",
+        description:
+            "Give your content room to breathe. Learn how to build flexible layouts with a main content area and a perfectly balanced sidebar.",
+        category: "CSS",
+
+        topic: "Fundamentals",
+        difficulty: "Beginner",
+        status: "published",
+
+        learningUrl: "https://github.com/freetimezp/school-029-two-column",
+        learningDemo: "https://freetimezp.github.io/school-029-two-column/",
+        testUrl: "https://github.com/freetimezp/skillscheck-029-two-column/",
+        testDemo: "https://freetimezp.github.io/skillscheck-029-two-column/",
+
+        preview: "./assets/images/100/029-two-column.jpg",
+        tags: [
+            "HTML",
+            "CSS",
+            "Grid",
+            "Flex",
+            "Column",
+            "Semantic HTML",
+            "Fundamentals",
+        ],
+
+        // skill test data
+        skillCheck: {
+            id: "029",
+            title: "CSS Two column layout",
+            enabled: true,
+        },
+    },
 ];
 
 // Future entries can use status: "planned" or "in-progress".
