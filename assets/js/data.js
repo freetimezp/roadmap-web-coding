@@ -926,6 +926,42 @@ export const roadmapData = [
             enabled: true,
         },
     },
+
+    {
+        id: 30,
+        number: "030",
+        title: "CSS Three column layout",
+        description:
+            "Three territories. One canvas. Discover how to divide your page into equal and unequal columns using CSS.",
+        category: "CSS",
+
+        topic: "Fundamentals",
+        difficulty: "Beginner",
+        status: "published",
+
+        learningUrl: "https://github.com/freetimezp/school-030-three-column",
+        learningDemo: "https://freetimezp.github.io/school-030-three-column/",
+        testUrl: "https://github.com/freetimezp/skillscheck-030-three-column/",
+        testDemo: "https://freetimezp.github.io/skillscheck-030-three-column/",
+
+        preview: "./assets/images/100/030-three-column.jpg",
+        tags: [
+            "HTML",
+            "CSS",
+            "Grid",
+            "Flex",
+            "Column",
+            "Semantic HTML",
+            "Fundamentals",
+        ],
+
+        // skill test data
+        skillCheck: {
+            id: "030",
+            title: "CSS Three column layout",
+            enabled: true,
+        },
+    },
 ];
 
 // Future entries can use status: "planned" or "in-progress".
