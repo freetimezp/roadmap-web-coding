@@ -27,6 +27,11 @@ html {
     scroll-padding-top: 90px;
 }
 
+::selection {
+    background: var(--accent);
+    color: var(--bg);
+}
+
 body {
     margin: 0;
     background: var(--bg);
