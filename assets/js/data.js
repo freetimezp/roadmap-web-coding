@@ -962,6 +962,42 @@ export const roadmapData = [
             enabled: true,
         },
     },
+
+    {
+        id: 31,
+        number: "031",
+        title: "HTML Responsive Navigation",
+        description:
+            "Learn how to design and build navigation systems that adapt beautifully to every screen — from spacious desktop layouts to compact mobile interfaces.",
+        category: "HTML",
+
+        topic: "Fundamentals",
+        difficulty: "Beginner",
+        status: "published",
+
+        learningUrl: "https://github.com/freetimezp/school-031-navigation",
+        learningDemo: "https://freetimezp.github.io/school-031-navigation/",
+        testUrl: "https://github.com/freetimezp/skillscheck-031-navigation/",
+        testDemo: "https://freetimezp.github.io/skillscheck-031-navigation/",
+
+        preview: "./assets/images/100/031-navigation.jpg",
+        tags: [
+            "HTML",
+            "CSS",
+            "Navigation",
+            "Menu",
+            "Toggle",
+            "Semantic HTML",
+            "Fundamentals",
+        ],
+
+        // skill test data
+        skillCheck: {
+            id: "031",
+            title: "HTML Responsive Navigation",
+            enabled: true,
+        },
+    },
 ];
 
 // Future entries can use status: "planned" or "in-progress".
